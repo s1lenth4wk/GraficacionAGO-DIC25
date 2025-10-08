@@ -25,6 +25,11 @@ while cap.isOpened():
     mask = cv2.inRange(hsv, lower_green, upper_green)
     # Refinar la máscara (puedes ajustar los parámetros para mejorar la detección)
     # Invertir la máscara para obtener las áreas que no son verdes
+
+    # Proyecto 1: A través de la segmentación de color, hacer que el flujo de movimiento
+    # deje un rastro de color (como si fuera un pincel).
+    
+    ####### Documentar mejor la funcion de los bitwise --> Hacer commit #########
     mask_inv = cv2.bitwise_not(mask)
     # Aplicar la máscara a la imagen original para mostrar solo las partes no verdes
     res1 = cv2.bitwise_and(frame, frame, mask=mask_inv)
