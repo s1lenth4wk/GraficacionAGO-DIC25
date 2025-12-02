@@ -1,1 +1,16 @@
-﻿* text=auto
+﻿# Normalize text files to LF in the repository and mark common binaries
+* text=auto
+
+# Mark common binary file types so Git won't try to normalize them
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.exe binary
+*.dll binary
+*.so binary
+*.zip binary
+*.tar.gz binary
+* text=auto
